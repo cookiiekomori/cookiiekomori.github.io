@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="cookiiekomori — мои проекты, творческие работы и немного меня самого.">
+<meta name="theme-color" content="#220a13">
+<title>cookiiekomori</title>
+<link rel="icon" href="assets/false-innocence-thumb.webp">
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<header class="wrap header">
+  <a class="brand" href="#home"><b>CK</b><span>cookiiekomori</span></a>
+  <nav aria-label="Навигация"><a href="#socials">Соцсети</a><a href="#discord">Discord</a><a href="#gallery">Галерея</a></nav>
+</header>
+<main id="home" class="wrap">
+  <section class="hero" aria-labelledby="name">
+    <div class="intro">
+      <p class="eyebrow">Данил Борискин</p>
+      <h1 id="name">cookiiekomori</h1>
+      <p class="intro-copy">Увлекаюсь дизайном и разработкой.<br>Здесь собраны мои проекты, творческие работы и немного меня самого.</p>
+      <div id="socials" class="socials"><p class="eyebrow">Соцсети</p>
+        <div class="social-list">
+          <a class="button primary" href="https://discordapp.com/users/528724400850206720" target="_blank" rel="noopener noreferrer">Discord</a>
+          <a class="button" href="https://vk.ru/cookiiekomori" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
+          <a class="button" href="https://t.me/cookiiekomori" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <a class="button" href="https://github.com/cookiiekomori" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </div>
+    <div class="avatar"><img src="assets/avatar.webp" alt="Фото Данила Борискина" width="640" height="640"></div>
+  </section>
+  <section id="discord" class="discord">
+    <h2>Мой Discord</h2>
+    <div class="projects">
+      <article class="project atrium">
+        <a class="counter" href="https://discord.gg/ZSUpv25GRz" target="_blank" rel="noopener noreferrer"><span id="members">—</span> <span id="members-unit">участников</span></a>
+        <div class="project-copy"><p class="eyebrow">Discord-сервер</p><h3>ATRIUM</h3><a class="button primary" href="https://discord.gg/ZSUpv25GRz" target="_blank" rel="noopener noreferrer">Войти на сервер</a></div>
+      </article>
+      <article class="project akki">
+        <a class="counter" href="https://discord.com/oauth2/authorize?client_id=1193474815655411782" target="_blank" rel="noopener noreferrer"><span id="servers">—</span> <span id="servers-unit">серверов</span></a>
+        <div class="project-copy"><p class="eyebrow">Discord-бот</p><h3>Akki</h3><a class="button primary" href="https://github.com/cookiiekomori/akki-media" target="_blank" rel="noopener noreferrer">О боте</a></div>
+      </article>
+    </div>
+  </section>
+  <section id="gallery" class="gallery">
+    <h2>Галерея работ</h2>
+    <p class="section-copy">Графический дизайн — моё хобби.</p>
+    <div class="works">
+      <button class="work" type="button" data-image="false-innocence" data-title="False Innocence"><img src="assets/false-innocence-thumb.webp" alt="Логотип кролика и скорпиона" width="800" height="800" loading="lazy"><span>False Innocence</span></button>
+      <button class="work" type="button" data-image="nexteam" data-title="Nexteam"><img src="assets/nexteam-thumb.webp" alt="Геометрический логотип Nexteam" width="690" height="690" loading="lazy"><span>Nexteam</span></button>
+      <button class="work" type="button" data-image="akairi-ornament" data-title="AKAIRI"><img src="assets/akairi-ornament-thumb.webp" alt="Орнаментальная монограмма AKAIRI" width="800" height="800" loading="lazy"><span>AKAIRI</span></button>
+      <button class="work landscape" type="button" data-image="desiign" data-title="Desiign"><img src="assets/desiign-thumb.webp" alt="Композиция с неоновыми геометрическими фигурами" width="800" height="450" loading="lazy"><span>Desiign</span></button>
+      <button class="work" type="button" data-image="akairi-geometric" data-title="AKAIRI — геометрия"><img src="assets/akairi-geometric-thumb.webp" alt="Красная геометрическая монограмма AKAIRI" width="800" height="800" loading="lazy"><span>AKAIRI — геометрия</span></button>
+    </div>
+  </section>
+</main>
+<footer class="wrap footer"><span>cookiiekomori</span><a href="#home">Наверх</a></footer>
+<dialog id="lightbox" aria-label="Просмотр работы"><div class="lightbox-inner"><header><span id="art-title"></span><button type="button" id="close" aria-label="Закрыть">×</button></header><div class="art"><img id="art-image" alt=""></div><div class="controls"><button type="button" id="prev" aria-label="Предыдущая работа">‹</button><span id="position"></span><button type="button" id="next" aria-label="Следующая работа">›</button></div></div></dialog>
+</body></html>
