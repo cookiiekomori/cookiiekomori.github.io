@@ -21,3 +21,14 @@
 body{background-image:url('assets/rabbit-pattern.svg'),radial-gradient(ellipse at 77% 12rem,#491624 0%,transparent 60rem);background-color:#220a13;background-repeat:repeat,no-repeat;background-size:1000px 780px,auto;background-attachment:fixed,scroll}
 @media (max-width:600px){body{background-size:680px 530.4px,auto;background-attachment:scroll,scroll}}
 
+
+/* Rabbit Party — cover stays at its original 16:9 aspect ratio. */
+.rabbit-project{display:grid;grid-template-columns: minmax(0,44%) minmax(0,1fr);align-items:center;gap:22px;margin-top:20px;padding:14px;border:1px solid var(--line);border-radius:8px;background:#391523e8}
+.rabbit-cover{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:6px;background:#220a13}
+.rabbit-copy{padding:10px 10px 10px 0;min-width:0}
+.rabbit-copy .eyebrow{font-size:13px;margin:0 0 4px}
+.rabbit-copy h3{margin:0 0 8px;font-size:30px;line-height:1.17}
+.rabbit-copy>p:not(.eyebrow){font-size:15px;color:var(--muted);margin:0 0 16px}
+.rabbit-actions{display:flex;flex-wrap:wrap;gap:9px}
+.rabbit-actions .button{font-size:14px;min-height:36px}
+@media(max-width:720px){.rabbit-project{grid-template-columns:1fr;gap:14px;margin-top:14px;padding:12px}.rabbit-copy{padding:0 2px 3px}.rabbit-copy h3{font-size:26px}.rabbit-actions .button{flex:1;min-width:140px}}
